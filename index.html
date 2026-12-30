@@ -1,0 +1,46 @@
+<!doctype html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Crachá: cadastro de usuários com confirmação de e-mail, recuperação de senha, sessões e administração." />
+    <meta name="theme-color" content="#14532d" />
+    <meta name="referrer" content="no-referrer" />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    <title>Crachá — sua conta</title>
+  </head>
+  <body>
+    <header class="top">
+      <a class="brand" href="#entrar" id="brand">
+        <span class="brand__clip" aria-hidden="true"></span>
+        <span>Crachá</span>
+      </a>
+      <nav class="top__nav" id="nav" aria-label="Conta" hidden>
+        <a href="#conta" data-nav="conta">Minha conta</a>
+        <a href="#admin" data-nav="admin" id="nav-admin" hidden>Administração</a>
+        <button type="button" class="link" id="logout">Sair</button>
+      </nav>
+    </header>
+
+    <main class="stage" id="stage" aria-live="polite" tabindex="-1"></main>
+
+    <button type="button" class="outbox-toggle" id="outbox-toggle" hidden aria-controls="outbox" aria-expanded="false">
+      Caixa de saída <span class="outbox-toggle__count" id="outbox-count">0</span>
+    </button>
+    <aside class="outbox" id="outbox" hidden aria-labelledby="outbox-title">
+      <header class="outbox__head">
+        <div>
+          <h2 id="outbox-title">Caixa de saída</h2>
+          <p>Modo de desenvolvimento: os e-mails ficam aqui em vez de serem enviados. Configure <code>MAIL_MODE=smtp</code> para enviar de verdade.</p>
+        </div>
+        <button type="button" class="icon-btn" id="outbox-close" aria-label="Fechar caixa de saída">×</button>
+      </header>
+      <ol class="outbox__list" id="outbox-list"></ol>
+      <article class="outbox__mail" id="outbox-mail" hidden></article>
+      <footer class="outbox__foot"><button type="button" class="link" id="outbox-clear">Esvaziar</button></footer>
+    </aside>
+
+    <div class="toast" id="toast" role="status" hidden></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
