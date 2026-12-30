@@ -4,7 +4,7 @@
   "description": "Ciclo de vida completo da conta: cadastro com confirmação por e-mail, esqueci a senha, troca de e-mail e senha, sessões, exclusão e administração. SQLite embutido do Node e envio por SMTP sem dependências.",
   "type": "module",
   "private": true,
-  "author": "NullVulp",
+  "author": "CodeWhispering",
   "license": "MIT",
   "scripts": {
     "dev": "node scripts/dev.js",

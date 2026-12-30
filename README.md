@@ -2,7 +2,7 @@
 
 # Crachá — cadastro de usuários com o ciclo de vida completo da conta
 
-[![Testes](https://github.com/NullVulp/user-registration/actions/workflows/testes.yml/badge.svg)](https://github.com/NullVulp/user-registration/actions/workflows/testes.yml)
+[![Testes](https://github.com/CodeWhispering/user-registration/actions/workflows/testes.yml/badge.svg)](https://github.com/CodeWhispering/user-registration/actions/workflows/testes.yml)
 
 Cadastro de usuários em Node.js com SQLite embutido. Cobre o ciclo inteiro da conta:
 - confirmação de e-mail por link e "esqueci minha senha";
@@ -12,7 +12,7 @@ Cadastro de usuários em Node.js com SQLite embutido. Cobre o ciclo inteiro da c
 
 Os e-mails saem por **SMTP de verdade**, com um cliente próprio sem dependências. Em desenvolvimento, ficam numa caixa de saída que a própria página mostra.
 
-É a evolução do [login-validation](https://github.com/NullVulp/login-validation) (#12): as regras de senha e o hash scrypt vêm de lá, e as sessões saíram da memória para o banco.
+É a evolução do [login-validation](https://github.com/CodeWhispering/login-validation) (#12): as regras de senha e o hash scrypt vêm de lá, e as sessões saíram da memória para o banco.
 
 ![Crachá — cadastro com as regras de senha](screenshots/register.png)
 
@@ -140,7 +140,7 @@ Copie `.env.example` para `.env`. Nada é obrigatório para testar: sem configur
 Requisitos: **Node.js 22.13 ou mais novo** (por causa do `node:sqlite`) e npm. Funciona no Windows, Linux e macOS.
 
 ```bash
-git clone https://github.com/NullVulp/user-registration.git
+git clone https://github.com/CodeWhispering/user-registration.git
 cd user-registration
 npm install
 npm run dev      # API (3010) + página (5173) — abra http://localhost:5173
